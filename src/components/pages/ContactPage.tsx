@@ -13,9 +13,9 @@ import HeroSection from "../HeroSection"
 export default function ContactPage() {
   const [isSubmitting, setIsSubmitting] = useState(false)
   const bannerData = {
-    bg: "/images/bg.png",
-    image1: "/images/banners/contact/left.png",
-    image2: "/images/banners/contact/right.png"
+    bg: "/images/bg.webp",
+    image1: "/images/banners/contact/left.webp",
+    image2: "/images/banners/contact/right.webp"
   }
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
@@ -374,7 +374,7 @@ ${message}
       </section>
 
       {/* Footer CTA */}
-      <section className="py-16 bg-red-600 text-white text-center bg-[url('/images/bg.png')]">
+      <section className="py-16 bg-red-600 text-white text-center bg-[url('/images/bg.webp')]">
         
         <div className="container mx-auto px-4">
           <motion.div

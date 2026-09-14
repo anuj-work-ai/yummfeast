@@ -74,15 +74,115 @@ const occasionColorMap: Record<OccasionType, OccasionColors> = {
   },
 }
 
-export default function NewYearCelebrationOverlay({ show, onClose, enableFireworks = celebrationConfig.enableFireworks, occasion = celebrationConfig.occasion as OccasionType, enableConfetti = celebrationConfig.enableConfetti }: NewYearCelebrationOverlayProps) {
+
+const holidayConfig = {
+  "2026-09-14": {
+    heading: "Happy Ganesh Chaturthi!",
+    subheading: "May Lord Ganesha bring you joy and prosperity.",
+    occasion: "luxuryGold",
+    enableConfetti: true,
+    enableFireworks: false,
+    buttonLabel: "Celebrate With Us",
+    buttonLink: "https://www.instagram.com/yummfeast.in/"
+  },
+  "2026-10-19": {
+    heading: "Happy Mahanavmi!",
+    subheading: "Wishing you a joyous and blessed Mahanavmi.",
+    occasion: "warmGlow",
+    enableConfetti: true,
+    enableFireworks: true,
+    buttonLabel: "Munch With Us",
+    buttonLink: "https://www.instagram.com/yummfeast.in/"
+  },
+  "2026-10-29": {
+    heading: "Happy Karwa Chauth!",
+    subheading: "Celebrate the bond of love and togetherness.",
+    occasion: "redOrange",
+    enableConfetti: true,
+    enableFireworks: false,
+    buttonLabel: "Munch With Us",
+    buttonLink: "https://www.instagram.com/yummfeast.in/"
+  },
+  "2026-11-08": {
+    heading: "Happy Diwali!",
+    subheading: "May your life be filled with light and happiness.",
+    occasion: "classicWarm",
+    enableConfetti: true,
+    enableFireworks: true,
+    buttonLabel: "Celebrate With Us",
+    buttonLink: "https://www.instagram.com/yummfeast.in/"
+  },
+  "2026-11-11": {
+    heading: "Happy Bhai Dooj!",
+    subheading: "Cherish the beautiful bond of siblings.",
+    occasion: "multicolor",
+    enableConfetti: true,
+    enableFireworks: false,
+    buttonLabel: "Munch With Us",
+    buttonLink: "https://www.instagram.com/yummfeast.in/"
+  },
+  "2026-11-14": {
+    heading: "Happy Children's Day!",
+    subheading: "Let's celebrate the joy of childhood.",
+    occasion: "blueCyan",
+    enableConfetti: true,
+    enableFireworks: false,
+    buttonLabel: "Munch With Us",
+    buttonLink: "https://www.instagram.com/yummfeast.in/"
+  },
+  "2026-11-15": {
+    heading: "Happy Chhath Puja!",
+    subheading: "May the Sun God bless you with prosperity.",
+    occasion: "amberSunset",
+    enableConfetti: false,
+    enableFireworks: true,
+    buttonLabel: "Celebrate With Us",
+    buttonLink: "https://www.instagram.com/yummfeast.in/"
+  },
+  "2026-11-16": {
+    heading: "Happy Chhath Puja!",
+    subheading: "May the Sun God bless you with prosperity.",
+    occasion: "amberSunset",
+    enableConfetti: false,
+    enableFireworks: true,
+    buttonLabel: "Celebrate With Us",
+    buttonLink: "https://www.instagram.com/yummfeast.in/"
+  },
+  "2026-12-25": {
+    heading: "Merry Christmas!",
+    subheading: "Wishing you a season of joy and love.",
+    occasion: "redOrange",
+    enableConfetti: true,
+    enableFireworks: true,
+    buttonLabel: "Celebrate With Us",
+    buttonLink: "https://www.instagram.com/yummfeast.in/"
+  }
+};
+
+const getTodayString = () => {
+  const d = new Date();
+  const year = d.getFullYear();
+  const month = String(d.getMonth() + 1).padStart(2, '0');
+  const day = String(d.getDate()).padStart(2, '0');
+  return `${year}-${month}-${day}`;
+};
+
+const getActiveConfig = () => {
+  const today = getTodayString();
+  return holidayConfig[today] || celebrationConfig;
+};
+
+const activeConfig = getActiveConfig();
+
+export default function NewYearCelebrationOverlay({ show, onClose, enableFireworks = activeConfig.enableFireworks, occasion = activeConfig.occasion as OccasionType, enableConfetti = activeConfig.enableConfetti }: NewYearCelebrationOverlayProps) {
   const [mounted, setMounted] = useState(false)
   const [showFireworks, setShowFireworks] = useState(enableFireworks)
   const colors = occasionColorMap[occasion]
   const [showConfetti, setShowConfetti] = useState(enableConfetti)
-  const heading = celebrationConfig.heading
-  const subheading = celebrationConfig.subheading
-  const buttonLabel = celebrationConfig.buttonLabel
-  const buttonLink = celebrationConfig.buttonLink
+  const heading = activeConfig.heading
+  const subheading = activeConfig.subheading
+  const buttonLabel = activeConfig.buttonLabel
+  const buttonLink = activeConfig.buttonLink
 
   useEffect(() => {
     if (!show) return

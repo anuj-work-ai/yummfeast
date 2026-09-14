@@ -1,3 +1,4 @@
+"use client";
 import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card"
 import { Heart, Eye, Award, CheckCircle, Calendar, MapPin } from "lucide-react"
@@ -8,9 +9,9 @@ import HeroSection from "../HeroSection";
 export default function AboutPage() {
 
   const bannerData = {
-    bg: "/images/bg.png",
-    image1: "/images/banners/about/left.png",
-    image2: "/images/banners/about/right.png"
+    bg: "/images/bg.webp",
+    image1: "/images/banners/about/left.webp",
+    image2: "/images/banners/about/right.webp"
   }
 
   return (
@@ -21,7 +22,7 @@ export default function AboutPage() {
       {/* Our Story with distressed border */}
       <section className="py-16 relative"
       style={{
-          backgroundImage: "url('/images/white-bg.jpg')",
+          backgroundImage: "url('/images/white-bg.webp')",
           backgroundRepeat: "no-repeat",
           backgroundSize: "cover",
           backgroundPosition: "center",
@@ -78,7 +79,7 @@ export default function AboutPage() {
             >
               <div className="aspect-video mt-4 rounded-lg overflow-hidden relative z-10">
                 <img
-                  src="images/about/about.png"
+                  src="images/about/about.webp"
                   alt="Our Story"
                   className="h-full object-cover"
                 />
@@ -181,7 +182,7 @@ export default function AboutPage() {
       {/* Our Vision */}
       <section className="relative overflow-hidden py-16 bg-white"
       style={{
-          backgroundImage: "url('/images/white-bg.jpg')",
+          backgroundImage: "url('/images/white-bg.webp')",
           backgroundRepeat: "no-repeat",
           backgroundSize: "cover",
           backgroundPosition: "center",
@@ -354,7 +355,7 @@ export default function AboutPage() {
 
                         {/* Actual certificate image */}
                         <img
-                          src="/images/about/Gold_certificate.jpg"
+                          src="/images/about/Gold_certificate.webp"
                           alt="ZED Gold Certificate - MICRO COMMERCIAL PVT. LTD."
                           className="w-full max-w-md h-auto rounded-md transition-transform duration-300 group-hover:scale-105"
                         />
@@ -413,7 +414,7 @@ export default function AboutPage() {
 
       {/* Team Section with ink blob frames */}
       <section className="bg-white py-8 relative" style={{
-          backgroundImage: "url('/images/white-bg.jpg')",
+          backgroundImage: "url('/images/white-bg.webp')",
           backgroundRepeat: "no-repeat",
           backgroundSize: "cover",
           backgroundPosition: "center",
@@ -461,7 +462,7 @@ export default function AboutPage() {
                 name: "Mr. Manish Pansari",
                 role: "CEO & Managing Director",
                 image:
-                  "/images/team/team1.jpeg",
+                  "/images/team/team1.webp",
               }
             ].map((member, index) => (
               <motion.div

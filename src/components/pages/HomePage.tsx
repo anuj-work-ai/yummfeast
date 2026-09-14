@@ -161,7 +161,7 @@ const ProductCircle = ({
   return (
     <div className="flex flex-col items-center gap-4">
       <motion.img
-        src="/images/patch3.png"
+        src="/images/patch3.webp"
         alt=""
         className="absolute top-6 h-52 w-52"
         animate={{ rotate: 360 }}
@@ -200,7 +200,7 @@ const features = [
     title: "Endless Flavors",
     description:
       "From classic to exotic, we offer an incredible variety of flavors to satisfy every craving and preference.",
-    image: "/flavor-variety.png",
+    image: "/flavor-variety.webp",
     color: "from-orange-500 to-red-500",
     bgColor: "bg-gradient-to-br from-orange-50 to-red-50",
   },
@@ -209,7 +209,7 @@ const features = [
     title: "Shared Moments",
     description:
       "Our snacks bring people together, creating precious moments of joy and connection with loved ones.",
-    image: "/sharing-moments.png",
+    image: "/sharing-moments.webp",
     color: "from-pink-500 to-purple-500",
     bgColor: "bg-gradient-to-br from-pink-50 to-purple-50",
   },
@@ -218,7 +218,7 @@ const features = [
     title: "Quality Production",
     description:
       "State-of-the-art facilities and rigorous quality control ensure every pack meets our highest standards.",
-    image: "/quality-production.png",
+    image: "/quality-production.webp",
     color: "from-blue-500 to-indigo-500",
     bgColor: "bg-gradient-to-br from-blue-50 to-indigo-50",
   },
@@ -265,7 +265,7 @@ const FeatureCard = ({
       {/* Background Image */}
       <div className="absolute inset-0 opacity-20 group-hover:opacity-30 transition-opacity duration-300">
         <img
-          src="/images/featureBg.png"
+          src="/images/featureBg.webp"
           alt={feature.title}
           className="w-full h-full object-cover"
         />
@@ -351,7 +351,7 @@ export default function HomePage({ navigateTo }: HomePageProps) {
   const [scrollY, setScrollY] = useState(0);
   const heroRef = useRef<HTMLElement>(null);
   const [currentChipIndex, setCurrentChipIndex] = useState(0);
-  const [selectedChip, setSelectedChip] = useState("images/chips1.png");
+  const [selectedChip, setSelectedChip] = useState("images/chips1.webp");
   const [currentFactIndex, setCurrentFactIndex] = useState(0);
   const [isVisible, setIsVisible] = useState(true);
   const [isMobile, setIsMobile] = useState(false);
@@ -377,46 +377,53 @@ export default function HomePage({ navigateTo }: HomePageProps) {
     return () => clearInterval(interval);
   }, []);
 
-  // const instagramPosts = useMemo(() => {
-  //   return [...instagramData.posts]
-  //     .sort((a, b) => {
-  //       const dateDiff =
-  //         new Date(b.dateAdded).getTime() - new Date(a.dateAdded).getTime();
+  const [instagramPosts, setInstagramPosts] = useState<any[]>(instagramData.posts.slice(0, 8));
+  const [isLoadingInstagram, setIsLoadingInstagram] = useState(true);
 
-  //       if (dateDiff !== 0) return dateDiff;
-
-  //       return Number(b.id) - Number(a.id);
-  //     })
-  //     .slice(0, 8);
-  // }, []);
+  useEffect(() => {
+    async function fetchInstagram() {
+      try {
+        const res = await fetch('/api/instagram');
+        const json = await res.json();
+        if (json.data && json.data.length > 0) {
+          setInstagramPosts(json.data.slice(0, 8));
+        }
+      } catch (error) {
+        console.error('Failed to fetch instagram posts', error);
+      } finally {
+        setIsLoadingInstagram(false);
+      }
+    }
+    fetchInstagram();
+  }, []);
 
   const chipVariants = [
-    "images/chips1.png",
-    "images/chips2.png",
-    "images/chips3.png",
-    "images/chips4.png",
+    "images/chips1.webp",
+    "images/chips2.webp",
+    "images/chips3.webp",
+    "images/chips4.webp",
   ];
 
   const chipColorMap = {
-    "images/chips1.png": {
+    "images/chips1.webp": {
       bg: "bg-red-600",
       ring: "border-red-400",
       text: "text-red-600",
       shadow: "red",
     },
-    "images/chips2.png": {
+    "images/chips2.webp": {
       bg: "bg-blue-600",
       ring: "border-blue-400",
       text: "text-blue-600",
       shadow: "blue",
     },
-    "images/chips3.png": {
+    "images/chips3.webp": {
       bg: "bg-green-600",
       ring: "border-green-400",
       text: "text-green-600",
       shadow: "green",
     },
-    "images/chips4.png": {
+    "images/chips4.webp": {
       bg: "bg-purple-600",
       ring: "border-purple-400",
       text: "text-purple-600",
@@ -425,7 +432,7 @@ export default function HomePage({ navigateTo }: HomePageProps) {
   };
 
   const { bg, ring, text, shadow } =
-    chipColorMap[selectedChip] || chipColorMap["images/chips1.png"];
+    chipColorMap[selectedChip] || chipColorMap["images/chips1.webp"];
 
   useEffect(() => {
     const handleScroll = () => {
@@ -455,7 +462,7 @@ export default function HomePage({ navigateTo }: HomePageProps) {
       title: "Flavor Fiesta",
       description:
         "Whether you’re vibing with Cream & Onion coolness or diving into a Magic Masala flavor storm — we bring the party to your palate.",
-      image: "/images/pic2.png",
+      image: "/images/pic2.webp",
       color: "from-orange-500 to-red-500",
       bgColor: "bg-gradient-to-br from-orange-50 to-red-50",
     },
@@ -464,7 +471,7 @@ export default function HomePage({ navigateTo }: HomePageProps) {
       title: "Snack & Bond",
       description:
         "Our snacks bring people together — for laughs, movie nights, road trips, or just “oops, I ate the whole pack” moments.",
-      image: "/images/sharing-moments.png",
+      image: "/images/sharing-moments.webp",
       color: "from-pink-500 to-purple-500",
       bgColor: "bg-gradient-to-br from-pink-50 to-purple-50",
     },
@@ -473,7 +480,7 @@ export default function HomePage({ navigateTo }: HomePageProps) {
       title: "Crispy Craftsmanship",
       description:
         "Crunch meets quality. We whip up our snacks in top-tier facilities with ninja-level quality control — so every pack is a superstar.",
-      image: "/images/features/quality-production.png",
+      image: "/images/features/quality-production.webp",
       color: "from-blue-500 to-indigo-500",
       bgColor: "bg-gradient-to-br from-blue-50 to-indigo-50",
     },
@@ -482,28 +489,28 @@ export default function HomePage({ navigateTo }: HomePageProps) {
   const banners = [
     {
       id: 0,
-      image1: "/images/banners/main.jpg",
-      image2: "/images/banners/mob-main.jpg",
+      image1: "/images/banners/main.webp",
+      image2: "/images/banners/mob-main.webp",
     },
     {
       id: 1,
-      image1: "/images/b1l.png",
-      image2: "/images/b1r.png",
+      image1: "/images/b1l.webp",
+      image2: "/images/b1r.webp",
     },
     {
       id: 2,
-      image1: "/images/banners/right2.png",
-      image2: "/images/banners/left2.png",
+      image1: "/images/banners/right2.webp",
+      image2: "/images/banners/left2.webp",
     },
     {
       id: 3,
-      image1: "/images/banners/left1.png",
-      image2: "/images/banners/right1.png",
+      image1: "/images/banners/left1.webp",
+      image2: "/images/banners/right1.webp",
     },
     {
       id: 4,
-      image1: "/images/b2r.png",
-      image2: "/images/b2l.png",
+      image1: "/images/b2r.webp",
+      image2: "/images/b2l.webp",
     },
   ];
 
@@ -533,7 +540,7 @@ export default function HomePage({ navigateTo }: HomePageProps) {
       {/* Hero Section */}
       <section
         ref={heroRef}
-        className="relative min-h-[45vh] md:min-h-[75vh] flex place-items-center justify-between px-6 md:px-60 overflow-hidden bg-[url('/images/bg.png')]"
+        className="relative min-h-[45vh] md:min-h-[75vh] flex place-items-center justify-between px-6 md:px-60 overflow-hidden bg-[url('/images/bg.webp')]"
       >
         {/* Navigation Buttons */}
         <button
@@ -627,7 +634,7 @@ export default function HomePage({ navigateTo }: HomePageProps) {
               </clipPath>
             </defs>
             <image
-              href="/images/white-bg1.jpg"
+              href="/images/white-bg1.webp"
               width="1200"
               height="120"
               preserveAspectRatio="none"
@@ -654,7 +661,7 @@ export default function HomePage({ navigateTo }: HomePageProps) {
       <section
         className="py-16 relative"
         style={{
-          backgroundImage: "url('/images/white-bg.jpg')",
+          backgroundImage: "url('/images/white-bg.webp')",
           backgroundRepeat: "no-repeat",
           backgroundSize: "cover",
           backgroundPosition: "center",
@@ -852,7 +859,7 @@ export default function HomePage({ navigateTo }: HomePageProps) {
       <section
         className="py-12 bg-gradient-to-b from-blue-50 via-white to-orange-50 relative overflow-hidden"
         style={{
-          backgroundImage: "url('/images/white-bg.jpg')",
+          backgroundImage: "url('/images/white-bg.webp')",
           backgroundRepeat: "no-repeat",
           backgroundSize: "cover",
           backgroundPosition: "top",
@@ -929,7 +936,7 @@ export default function HomePage({ navigateTo }: HomePageProps) {
         <div className="container mx-auto my-16 px-4 relative z-10">
           <div className="max-w-4xl mx-auto">
             <img
-              src="/images/rollerCoaster4.png"
+              src="/images/rollerCoaster4.webp"
               alt="Roller Coaster Image"
               className="hidden md:block absolute -top-32 right-16 h-80 w-80 z-20"
             />
@@ -1071,7 +1078,7 @@ export default function HomePage({ navigateTo }: HomePageProps) {
               </motion.div>
             </motion.div>
             <img
-              src="/images/packet.png"
+              src="/images/packet.webp"
               alt="Chips Packet"
               className="hidden md:block absolute -bottom-32 left-16 h-64 w-64 z-20"
             />
@@ -1084,7 +1091,7 @@ export default function HomePage({ navigateTo }: HomePageProps) {
       <section
         className="py-24 bg-no-repeat bg-cover relative overflow-hidden z-0"
         style={{
-          backgroundImage: "url('/images/white-bg.jpg')",
+          backgroundImage: "url('/images/white-bg.webp')",
           backgroundRepeat: "no-repeat",
           backgroundSize: "cover",
           backgroundPosition: "top",
@@ -1125,17 +1132,23 @@ export default function HomePage({ navigateTo }: HomePageProps) {
           {/* Instagram Feed Grid */}
           <div className="max-w-6xl mx-auto">
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
-              {instagramData.posts.map((post, index) => (
-                <motion.div
-                  key={post.img}
-                  initial={{ opacity: 0, scale: 0.8 }}
-                  whileInView={{ opacity: 1, scale: 1 }}
-                  transition={{ duration: 0.5, delay: index * 0.1 }}
-                  viewport={{ once: true }}
-                  whileHover={{ scale: 1.05, y: -5 }}
-                  className="relative group cursor-pointer overflow-hidden rounded-lg shadow-lg"
-                  onClick={() => window.open(post.link, "_blank")}
-                >
+              {isLoadingInstagram ? (
+                // Skeleton loader
+                Array.from({ length: 8 }).map((_, idx) => (
+                  <div key={idx} className="aspect-square bg-gray-200 animate-pulse rounded-lg shadow-lg" />
+                ))
+              ) : (
+                instagramPosts.map((post, index) => (
+                  <motion.div
+                    key={post.img || index}
+                    initial={{ opacity: 0, scale: 0.8 }}
+                    whileInView={{ opacity: 1, scale: 1 }}
+                    transition={{ duration: 0.5, delay: index * 0.1 }}
+                    viewport={{ once: true }}
+                    whileHover={{ scale: 1.05, y: -5 }}
+                    className="relative group cursor-pointer overflow-hidden rounded-lg shadow-lg"
+                    onClick={() => window.open(post.link, "_blank")}
+                  >
                   <div className="aspect-square bg-gradient-to-br from-pink-100 to-purple-100 relative overflow-hidden">
                     <img
                       src={post.img || "/placeholder.svg"}
@@ -1186,7 +1199,7 @@ export default function HomePage({ navigateTo }: HomePageProps) {
                     )}
                   </div>
                 </motion.div>
-              ))}
+              )))}
             </div>
 
             {/* Action buttons */}
@@ -1321,7 +1334,7 @@ export default function HomePage({ navigateTo }: HomePageProps) {
           }}
         >
           <img
-            src="/images/twister.png"
+            src="/images/twister.webp"
             alt="Floating chip"
             className="w-full h-full object-contain drop-shadow-lg"
           />
@@ -1341,7 +1354,7 @@ export default function HomePage({ navigateTo }: HomePageProps) {
           }}
         >
           <img
-            src="/images/kurkure.png"
+            src="/images/kurkure.webp"
             alt="Floating chip"
             className="w-full h-full object-contain drop-shadow-lg"
           />

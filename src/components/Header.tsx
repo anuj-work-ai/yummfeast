@@ -24,7 +24,7 @@ export default function Header({ navigateTo, currentPage, isMenuOpen, setIsMenuO
             <Menu className="h-6 w-6" />
           </Button>
           <div className="flex items-center cursor-pointer" onClick={() => navigateTo("home")}>
-            <img src="/images/newlogo.png" alt="Yummfeast Logo" className="h-16 m-4" />
+            <img src="/images/newlogo.webp" alt="Yummfeast Logo" className="h-16 m-4" />
           </div>
         </div>
 
@@ -43,7 +43,7 @@ export default function Header({ navigateTo, currentPage, isMenuOpen, setIsMenuO
           <div className="flex flex-col h-full">
             <div className="flex items-center justify-between py-4">
               <div className="flex items-center">
-                <img src="/images/logo.png" alt="Yummfeast Logo" className="h-12 mr-2" />
+                <img src="/images/logo.webp" alt="Yummfeast Logo" className="h-12 mr-2" />
               </div>
               {/* <Button variant="ghost" size="icon" onClick={() => setIsMenuOpen(false)}>
                 <X className="h-5 w-5" />

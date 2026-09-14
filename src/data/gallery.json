@@ -1,8 +1,8 @@
 {
   "heroSection": {
-    "bg": "/images/bg.png",
-    "image1": "/images/banners/gallery/left.png",
-    "image2": "/images/banners/gallery/right.png"
+    "bg": "/images/bg.webp",
+    "image1": "/images/banners/gallery/left.webp",
+    "image2": "/images/banners/gallery/right.webp"
   },
   "filters": [
     {
@@ -26,163 +26,163 @@
     {
       "id": 1,
       "title": "Goa Trip",
-      "image": "/images/gallery/pic1.png",
+      "image": "/images/gallery/pic1.webp",
       "category": "Trip"
     },
     {
       "id": 2,
       "title": "Goa Trip",
-      "image": "/images/gallery/pic2.png",
+      "image": "/images/gallery/pic2.webp",
       "category": "Trip"
     },
     {
       "id": 3,
       "title": "Goa Trip",
-      "image": "/images/gallery/pic3.png",
+      "image": "/images/gallery/pic3.webp",
       "category": "Trip"
     },
     {
       "id": 4,
       "title": "Kashmir Trip",
-      "image": "/images/gallery/pic4.png",
+      "image": "/images/gallery/pic4.webp",
       "category": "Trip"
     },
     {
       "id": 5,
       "title": "Kashmir Trip",
-      "image": "/images/gallery/pic5.png",
+      "image": "/images/gallery/pic5.webp",
       "category": "Trip"
     },
     {
       "id": 6,
       "title": "Kashmir Trip",
-      "image": "/images/gallery/pic6.png",
+      "image": "/images/gallery/pic6.webp",
       "category": "Trip"
     },
     {
       "id": 7,
       "title": "Dealer Meet",
-      "image": "/images/gallery/pic7.jpg",
+      "image": "/images/gallery/pic7.webp",
       "category": "Event"
     },
     {
       "id": 8,
       "title": "Dealer Event",
-      "image": "/images/gallery/pic8.jpg",
+      "image": "/images/gallery/pic8.webp",
       "category": "Event"
     },
     {
       "id": 9,
       "title": "Dealer Event",
-      "image": "/images/gallery/pic25.jpg",
+      "image": "/images/gallery/pic25.webp",
       "category": "Event"
     },
     {
       "id": 10,
       "title": "Cordelia Cruise",
-      "image": "/images/gallery/pic10.jpg",
+      "image": "/images/gallery/pic10.webp",
       "category": "Trip"
     },
     {
       "id": 11,
       "title": "Cordelia Cruise",
-      "image": "/images/gallery/pic11.jpg",
+      "image": "/images/gallery/pic11.webp",
       "category": "Trip"
     },
     {
       "id": 12,
       "title": "Cordelia Cruise",
-      "image": "/images/gallery/pic12.jpg",
+      "image": "/images/gallery/pic12.webp",
       "category": "Trip"
     },
     {
       "id": 13,
       "title": "Laboratory",
-      "image": "/images/gallery/pic13.jpg",
+      "image": "/images/gallery/pic13.webp",
       "category": "Facilities"
     },
     {
       "id": 14,
       "title": "Laboratory",
-      "image": "/images/gallery/pic14.jpg",
+      "image": "/images/gallery/pic14.webp",
       "category": "Facilities"
     },
     {
       "id": 15,
       "title": "Laboratory",
-      "image": "/images/gallery/pic15.jpg",
+      "image": "/images/gallery/pic15.webp",
       "category": "Facilities"
     },
     {
       "id": 16,
       "title": "Manali Trip",
-      "image": "/images/gallery/pic16.jpg",
+      "image": "/images/gallery/pic16.webp",
       "category": "Trip"
     },
     {
       "id": 17,
       "title": "Manali Trip",
-      "image": "/images/gallery/pic17.jpg",
+      "image": "/images/gallery/pic17.webp",
       "category": "Trip"
     },
     {
       "id": 18,
       "title": "Manali Trip",
-      "image": "/images/gallery/pic18.jpg",
+      "image": "/images/gallery/pic18.webp",
       "category": "Trip"
     },
     {
       "id": 19,
       "title": "Dealer Meet",
-      "image": "/images/gallery/pic19.jpg",
+      "image": "/images/gallery/pic19.webp",
       "category": "Event"
     },
     {
       "id": 20,
       "title": "Dealer Meet",
-      "image": "/images/gallery/pic20.jpg",
+      "image": "/images/gallery/pic20.webp",
       "category": "Event"
     },
     {
       "id": 21,
       "title": "Dealer Meet",
-      "image": "/images/gallery/pic21.jpg",
+      "image": "/images/gallery/pic21.webp",
       "category": "Event"
     },
     {
       "id": 22,
       "title": "Thailand Trip",
-      "image": "/images/gallery/pic22.png",
+      "image": "/images/gallery/pic22.webp",
       "category": "Trip"
     },
     {
       "id": 23,
       "title": "Thailand Trip",
-      "image": "/images/gallery/pic23.png",
+      "image": "/images/gallery/pic23.webp",
       "category": "Trip"
     },
     {
       "id": 24,
       "title": "Thailand Trip",
-      "image": "/images/gallery/pic24.png",
+      "image": "/images/gallery/pic24.webp",
       "category": "Trip"
     },
     {
       "id": 25,
       "title": "Bihar Business Connect",
-      "image": "/images/gallery/pic25.png",
+      "image": "/images/gallery/pic25.webp",
       "category": "Event"
     },
      {
       "id": 26,
       "title": "Bihar Business Connect",
-      "image": "/images/gallery/pic26.png",
+      "image": "/images/gallery/pic26.webp",
       "category": "Event"
     },
      {
       "id": 27,
       "title": "Bihar Business Connect",
-      "image": "/images/gallery/pic27.png",
+      "image": "/images/gallery/pic27.webp",
       "category": "Event"
     }
   ]

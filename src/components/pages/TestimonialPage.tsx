@@ -22,9 +22,9 @@ export default function TestimonialPage() {
   const [isSubmitting, setIsSubmitting] = useState(false);
 
   const bannerData = {
-    bg: "/images/bg.png",
-    image1: "/images/banners/testimonial/left.png",
-    image2: "/images/banners/testimonial/right.png",
+    bg: "/images/bg.webp",
+    image1: "/images/banners/testimonial/left.webp",
+    image2: "/images/banners/testimonial/right.webp",
   };
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
@@ -85,7 +85,7 @@ ${feedback}
       <section
         className="py-16 relative"
         style={{
-          backgroundImage: "url('/images/white-bg.jpg')",
+          backgroundImage: "url('/images/white-bg.webp')",
           backgroundRepeat: "no-repeat",
           backgroundSize: "cover",
           backgroundPosition: "top",

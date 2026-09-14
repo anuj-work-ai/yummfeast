@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description: '',
   generator: '',
   icons: {
-    icon: '/images/logo.png',
+    icon: '/images/logo.webp',
   },
 }
 

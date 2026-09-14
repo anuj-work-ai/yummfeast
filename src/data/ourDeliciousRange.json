@@ -2,28 +2,28 @@
   {
     "name": "Yummfeast Rings",
     "description": "Crunchy rings with a burst of tangy masala flavor",
-    "image": "/images/products/cream-and-onion.png",
+    "image": "/images/products/cream-and-onion.webp",
     "price": "₹10",
     "category": "Chips"
   },
   {
     "name": "Hara Matar",
     "description": "Crispy pasta snacks with Italian herbs seasoning",
-    "image": "/images/chips5.png",
+    "image": "/images/chips5.webp",
     "price": "₹5",
     "category": "Namkeen"
   },
   {
     "name": "Yummfeast All-in-One",
     "description": "A delightful mix of various namkeen for the perfect snack time",
-    "image": "/images/chips6.png",
+    "image": "/images/chips6.webp",
     "price": "₹20",
     "category": "Extruded"
   },
   {
     "name": "Yummfeast Rings",
     "description": "Crunchy rings with a burst of tangy masala flavor",
-    "image": "/images/chips7.png",
+    "image": "/images/chips7.webp",
     "price": "₹10",
     "category": "Fryums"
   }

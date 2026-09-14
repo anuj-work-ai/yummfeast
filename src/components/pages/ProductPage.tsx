@@ -37,7 +37,7 @@ const ProductCircle = ({
   return (
     <div className="relative flex flex-col items-center gap-4 mb-4">
       <motion.img
-        src="/images/patch3.png"
+        src="/images/patch3.webp"
         alt=""
         className="absolute top-6 h-52 w-52"
         animate={{ rotate: 360 }}
@@ -186,9 +186,9 @@ export default function ProductPage({category} : any) {
   }
 
   const bannerData = {
-    bg: "/images/bg.png",
-    image1: "/images/banners/products/left.png",
-    image2: "/images/banners/products/right.png"
+    bg: "/images/bg.webp",
+    image1: "/images/banners/products/left.webp",
+    image2: "/images/banners/products/right.webp"
   }
 
   return (
@@ -292,7 +292,7 @@ export default function ProductPage({category} : any) {
       <section
         className="py-16 relative"
         style={{
-          backgroundImage: "url('/images/white-bg.jpg')",
+          backgroundImage: "url('/images/white-bg.webp')",
           backgroundRepeat: "no-repeat",
           backgroundSize: "cover",
           backgroundPosition: "center",
@@ -371,7 +371,7 @@ export default function ProductPage({category} : any) {
           }}
         >
           <img
-            src={"/images/chip3 (1).png"}
+            src={"/images/chip3 (1).webp"}
             alt="Floating product"
             className="w-full h-full object-contain drop-shadow-lg"
           />
@@ -393,7 +393,7 @@ export default function ProductPage({category} : any) {
           }}
         >
           <img
-            src={"/images/chip4 (1).png"}
+            src={"/images/chip4 (1).webp"}
             alt="Floating product"
             className="w-full h-full object-contain drop-shadow-lg"
           />

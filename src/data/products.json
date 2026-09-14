@@ -7,7 +7,7 @@
       "price": "₹5",
       "category": "Chips",
       "subcategory": "classic",
-      "image": "/images/products/classic-salted.png",
+      "image": "/images/products/classic-salted.webp",
       "comingSoon": false
     },
     {
@@ -17,7 +17,7 @@
       "price": "₹5",
       "category": "Chips",
       "subcategory": "classic",
-      "image": "/images/products/cream-and-onion.png",
+      "image": "/images/products/cream-and-onion.webp",
       "comingSoon": false
     },
     {
@@ -27,7 +27,7 @@
       "price": "₹5",
       "category": "Chips",
       "subcategory": "classic",
-      "image": "/images/products/magic-masala.png",
+      "image": "/images/products/magic-masala.webp",
       "comingSoon": false
     },
     {
@@ -37,7 +37,7 @@
       "price": "₹5",
       "category": "Chips",
       "subcategory": "classic",
-      "image": "/images/products/tangy-tomato.png",
+      "image": "/images/products/tangy-tomato.webp",
       "comingSoon": false
     },
     {
@@ -47,7 +47,7 @@
       "price": "₹5",
       "category": "Extruded",
       "subcategory": "rings",
-      "image": "/images/products/rings.png",
+      "image": "/images/products/rings.webp",
       "comingSoon": false
     },
     {
@@ -57,7 +57,7 @@
       "price": "₹5",
       "category": "Namkeen",
       "subcategory": "traditional",
-      "image": "/images/products/panipuri.png",
+      "image": "/images/products/panipuri.webp",
       "comingSoon": false
     },
     {
@@ -67,7 +67,7 @@
       "price": "₹5",
       "category": "Fryums",
       "subcategory": "corn",
-      "image": "/images/products/katori.png",
+      "image": "/images/products/katori.webp",
       "comingSoon": false
     },
     {
@@ -77,7 +77,7 @@
       "price": "₹5",
       "category": "Fryums",
       "subcategory": "wheat",
-      "image": "/images/products/timer.png",
+      "image": "/images/products/timer.webp",
       "comingSoon": false
     },
     {
@@ -87,7 +87,7 @@
       "price": "₹5",
       "category": "Fryums",
       "subcategory": "wheat",
-      "image": "/images/products/spring-roll.png",
+      "image": "/images/products/spring-roll.webp",
       "comingSoon": false
     },
     {
@@ -97,7 +97,7 @@
       "price": "₹5",
       "category": "Fryums",
       "subcategory": "wheat",
-      "image": "/images/products/palak-paneer.png",
+      "image": "/images/products/palak-paneer.webp",
       "comingSoon": false
     },
     {
@@ -107,7 +107,7 @@
       "price": "₹5",
       "category": "Fryums",
       "subcategory": "corn",
-      "image": "/images/products/golu-molu.png",
+      "image": "/images/products/golu-molu.webp",
       "comingSoon": false
     },
     {
@@ -117,7 +117,7 @@
       "price": "₹5",
       "category": "Fryums",
       "subcategory": "wheat",
-      "image": "/images/products/noodles.png",
+      "image": "/images/products/noodles.webp",
       "comingSoon": false
     },
     {
@@ -127,7 +127,7 @@
       "price": "₹5",
       "category": "Fryums",
       "subcategory": "pasta",
-      "image": "/images/products/demo.png",
+      "image": "/images/products/demo.webp",
       "comingSoon": false
     },
     {
@@ -137,7 +137,7 @@
       "price": "₹5",
       "category": "Fryums",
       "subcategory": "corn",
-      "image": "/images/products/fingers.png",
+      "image": "/images/products/fingers.webp",
       "comingSoon": false
     },
     {
@@ -147,7 +147,7 @@
       "price": "₹5",
       "category": "Fryums",
       "subcategory": "corn",
-      "image": "/images/products/karare.png",
+      "image": "/images/products/karare.webp",
       "comingSoon": false
     },
     {
@@ -157,7 +157,7 @@
       "price": "₹5",
       "category": "Fryums",
       "subcategory": "corn",
-      "image": "/images/products/3d-twister.png",
+      "image": "/images/products/3d-twister.webp",
       "comingSoon": false
     },
     {
@@ -167,7 +167,7 @@
       "price": "₹5",
       "category": "Namkeen",
       "subcategory": "mix",
-      "image": "/images/products/bhel-mudhi.png",
+      "image": "/images/products/bhel-mudhi.webp",
       "comingSoon": false
     },
     {
@@ -177,7 +177,7 @@
       "price": "₹5",
       "category": "Namkeen",
       "subcategory": "mix",
-      "image": "/images/products/all-in-one.png",
+      "image": "/images/products/all-in-one.webp",
       "comingSoon": false
     },
     {
@@ -187,7 +187,7 @@
       "price": "₹5",
       "category": "Namkeen",
       "subcategory": "bhujia",
-      "image": "/images/products/aloo-bhujiya.png",
+      "image": "/images/products/aloo-bhujiya.webp",
       "comingSoon": false
     },
     {
@@ -197,7 +197,7 @@
       "price": "₹5",
       "category": "Namkeen",
       "subcategory": "traditional",
-      "image": "/images/products/badam-pakoda.png",
+      "image": "/images/products/badam-pakoda.webp",
       "comingSoon": false
     },
     {
@@ -207,7 +207,7 @@
       "price": "₹5",
       "category": "Namkeen",
       "subcategory": "traditional",
-      "image": "/images/products/chana-jor-garam.png",
+      "image": "/images/products/chana-jor-garam.webp",
       "comingSoon": false
     },
     {
@@ -217,7 +217,7 @@
       "price": "₹5",
       "category": "Namkeen",
       "subcategory": "traditional",
-      "image": "/images/products/moong-dal.png",
+      "image": "/images/products/moong-dal.webp",
       "comingSoon": false
     },
     {
@@ -227,7 +227,7 @@
       "price": "₹5",
       "category": "Namkeen",
       "subcategory": "traditional",
-      "image": "/images/products/chana-dal.png",
+      "image": "/images/products/chana-dal.webp",
       "comingSoon": false
     },
     {
@@ -237,7 +237,7 @@
       "price": "₹5",
       "category": "Namkeen",
       "subcategory": "traditional",
-      "image": "/images/products/hara-matar.png",
+      "image": "/images/products/hara-matar.webp",
       "comingSoon": false
     },
     {
@@ -247,7 +247,7 @@
       "price": "₹5",
       "category": "Namkeen",
       "subcategory": "mix",
-      "image": "/images/products/navratan-mixture.png",
+      "image": "/images/products/navratan-mixture.webp",
       "comingSoon": false
     },
     {
@@ -257,7 +257,7 @@
       "price": "₹5",
       "category": "Namkeen",
       "subcategory": "traditional",
-      "image": "/images/products/punjabi-tadka.png",
+      "image": "/images/products/punjabi-tadka.webp",
       "comingSoon": false
     },
     {
@@ -267,7 +267,7 @@
       "price": "₹5",
       "category": "Namkeen",
       "subcategory": "mix",
-      "image": "/images/products/chiwda-fry.png",
+      "image": "/images/products/chiwda-fry.webp",
       "comingSoon": false
     },
     {
@@ -277,7 +277,7 @@
       "price": "₹5",
       "category": "Namkeen",
       "subcategory": "traditional",
-      "image": "/images/products/gathiya.png",
+      "image": "/images/products/gathiya.webp",
       "comingSoon": false
     },
     {
@@ -287,7 +287,7 @@
       "price": "₹5",
       "category": "Namkeen",
       "subcategory": "traditional",
-      "image": "/images/products/hing-jeera-chana.png",
+      "image": "/images/products/hing-jeera-chana.webp",
       "comingSoon": false
     },
     {
@@ -297,7 +297,7 @@
       "price": "₹5",
       "category": "Namkeen",
       "subcategory": "traditional",
-      "image": "/images/products/salted-peanuts.png",
+      "image": "/images/products/salted-peanuts.webp",
       "comingSoon": false
     },
     {
@@ -307,7 +307,7 @@
       "price": "₹5",
       "category": "Namkeen",
       "subcategory": "bhujia",
-      "image": "/images/products/ratlami-sev.png",
+      "image": "/images/products/ratlami-sev.webp",
       "comingSoon": false
     },
     {
@@ -317,7 +317,7 @@
       "price": "₹30",
       "category": "Namkeen",
       "subcategory": "bhujia",
-      "image": "/images/products/all-in-one-30.png",
+      "image": "/images/products/all-in-one-30.webp",
       "comingSoon": false
     },
     {
@@ -327,7 +327,7 @@
       "price": "₹100",
       "category": "Namkeen",
       "subcategory": "bhujia",
-      "image": "/images/products/all-in-one-100.png",
+      "image": "/images/products/all-in-one-100.webp",
       "comingSoon": false
     },
     {
@@ -337,7 +337,7 @@
       "price": "₹10",
       "category": "Chips",
       "subcategory": "classic",
-      "image": "/images/products/cream-and-onion-10.png",
+      "image": "/images/products/cream-and-onion-10.webp",
       "comingSoon": false
     },
     {
@@ -347,7 +347,7 @@
       "price": "₹5",
       "category": "Namkeen",
       "subcategory": "bhujia",
-      "image": "/images/products/nimbu-bhujia.png",
+      "image": "/images/products/nimbu-bhujia.webp",
       "comingSoon": false
     },
     {
@@ -357,7 +357,7 @@
       "price": "₹5",
       "category": "Namkeen",
       "subcategory": "papdi",
-      "image": "/images/products/papdi.png",
+      "image": "/images/products/papdi.webp",
       "comingSoon": false
     },
     {
@@ -367,7 +367,7 @@
       "price": "₹5",
       "category": "Namkeen",
       "subcategory": "bhujia",
-      "image": "/images/products/paneer-bhujia.png",
+      "image": "/images/products/paneer-bhujia.webp",
       "comingSoon": false
     },
     {
@@ -377,7 +377,7 @@
       "price": "₹5",
       "category": "Namkeen",
       "subcategory": "bhujia",
-      "image": "/images/products/bhujia.png",
+      "image": "/images/products/bhujia.webp",
       "comingSoon": false
     },
      {
@@ -387,7 +387,7 @@
       "price": "₹5",
       "category": "Fryums",
       "subcategory": "corn",
-      "image": "/images/products/crispynoodles.png",
+      "image": "/images/products/crispynoodles.webp",
       "comingSoon": false
       },
     {
@@ -397,7 +397,7 @@
       "price": "₹5",
       "category": "Fryums",
       "subcategory": "corn",
-      "image": "/images/products/katorired.png",
+      "image": "/images/products/katorired.webp",
       "comingSoon": false
       },
     {
@@ -407,7 +407,7 @@
       "price": "₹10",
       "category": "Namkeen",
       "subcategory": "mix",
-      "image": "/images/products/dalmoth.png",
+      "image": "/images/products/dalmoth.webp",
       "comingSoon": false
       },
     {
@@ -417,7 +417,7 @@
       "price": "₹5",
       "category": "Fryums",
       "subcategory": "corn",
-      "image": "/images/products/krunchmunch.png",
+      "image": "/images/products/krunchmunch.webp",
       "comingSoon": false
       }
   ]
