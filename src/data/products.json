@@ -102,12 +102,12 @@
     },
     {
       "id": 13,
-      "name": "Golu Molu",
-      "description": "This snack features a \"tasty Masala\" flavor and comes in a fun, cylindrical shape, appealing to those who enjoy crunchy bites.",
+      "name": "Pizza Chips",
+      "description": "Experience the delicious taste of Italian pizza masala with every crispy, crunchy and flavour-packed bite!.",
       "price": "₹5",
       "category": "Fryums",
       "subcategory": "corn",
-      "image": "/images/products/golu-molu.webp",
+      "image": "/images/products/pizza-chips.jpeg",
       "comingSoon": false
     },
     {
