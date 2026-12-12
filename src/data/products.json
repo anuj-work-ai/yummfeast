@@ -312,7 +312,7 @@
     },
     {
       "id": 34,
-      "name": "All In One Medium",
+      "name": "All In One Rs.30/-",
       "description": "This namkeen mix offers the authentic taste loved by all, in a medium-sized pack.",
       "price": "₹30",
       "category": "Namkeen",
@@ -322,9 +322,9 @@
     },
     {
       "id": 35,
-      "name": "All In One Large",
+      "name": "All In One Rs.110/-",
       "description": "This namkeen mix offers the authentic taste loved by all, in a larger economy pack.",
-      "price": "₹100",
+      "price": "₹110",
       "category": "Namkeen",
       "subcategory": "bhujia",
       "image": "/images/products/all-in-one-100.webp",
@@ -332,7 +332,7 @@
     },
     {
       "id": 36,
-      "name": "Cream & Onion Chips Large",
+      "name": "Cream & Onion Chips Rs.10/-",
       "description": "A creamy and mildly sweet onion flavor in a larger pack.",
       "price": "₹10",
       "category": "Chips",
@@ -402,8 +402,8 @@
       },
     {
       "id": 43,
-      "name": "Dalmoth",
-      "description": "A classic, satisfyingly crunchy Indian savory mix (Namkeen) featuring a blend of fried lentils, nuts, and spices.",
+      "name": "Dalmoth Rs.10/-",
+      "description": "A classic, satisfyingly crunchy Indian savory mix (Namkeen) featuring a blend of fried lentils, nuts, and spices in a bigger pack.",
       "price": "₹10",
       "category": "Namkeen",
       "subcategory": "mix",
@@ -419,6 +419,14 @@
       "subcategory": "corn",
       "image": "/images/products/krunchmunch.webp",
       "comingSoon": false
-      }
+      },
+    "id": 45,
+      "name": "Dalmoth Rs.5/-",
+      "description": "The ultimate crunchy snack with a spicy kick, perfect for satisfying those intense craving moments!.",
+      "price": "₹5",
+      "category": "Namkeen",
+      "subcategory": "mix",
+      "image": "/images/products/dalmoth 5.png.png",
+      "comingSoon": false
   ]
 }
