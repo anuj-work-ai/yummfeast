@@ -420,7 +420,8 @@
       "image": "/images/products/krunchmunch.webp",
       "comingSoon": false
       },
-    "id": 45,
+    {
+      "id": 45,
       "name": "Dalmoth Rs.5/-",
       "description": "The ultimate crunchy snack with a spicy kick, perfect for satisfying those intense craving moments!.",
       "price": "₹5",
@@ -428,5 +429,6 @@
       "subcategory": "mix",
       "image": "/images/products/dalmoth 5.png.png",
       "comingSoon": false
+    }
   ]
 }
