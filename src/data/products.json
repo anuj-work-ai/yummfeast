@@ -429,6 +429,16 @@
       "subcategory": "mix",
       "image": "/images/products/dalmoth 5.png.png",
       "comingSoon": false
-    }
+    },
+    {
+      "id": 46,
+      "name": "Dalmoth Rs.110/-",
+      "description": "The ultimate crunchy snack with a spicy kick, perfect for satisfying those intense craving moments in a larger economy pack!.",
+      "price": "₹110",
+      "category": "Namkeen",
+      "subcategory": "mix",
+      "image": "/images/products/dalmoth 110.png",
+      "comingSoon": false
+    },
   ]
 }
