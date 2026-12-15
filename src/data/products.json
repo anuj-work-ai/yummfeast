@@ -439,6 +439,16 @@
       "subcategory": "mix",
       "image": "/images/products/dalmoth 110.png",
       "comingSoon": false
+    },
+     {
+      "id": 47,
+      "name": "Navratan Mixture Rs.30/-",
+      "description": "This namkeen is hailed as \"Our all time Favourite,\" offering a rich and diverse blend of nine savory ingredients in a bigger pack.",
+      "price": "₹30",
+      "category": "Namkeen",
+      "subcategory": "mix",
+      "image": "/images/products/navratan 30.png",
+      "comingSoon": false
     }
   ]
 }
